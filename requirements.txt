@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pandas
+numpy
+plotly
+streamlit
+httpx
+requests
+pandas_ta
+scikit-learn
+sqlalchemy
+aiofiles
+fastparquet
+statsmodels
+alpaca-py
